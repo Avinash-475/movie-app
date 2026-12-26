@@ -1,0 +1,12 @@
+nav { position: absolute; padding: 20px 40px; color: #e50914; font: bold 28px sans-serif; }
+header { height: 70vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 40px; background-size: cover; background-position: center; text-shadow: 0 2px 6px #000; }
+header h1 { font-size: 48px; margin: 0; color: #fff; }
+header p { max-width: 550px; }
+section { padding: 0 40px; }
+h2 { color: #fff; }
+.row { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 15px; }
+.row img { width: 180px; border-radius: 6px; transition: transform 0.2s; }
+.row img:hover { transform: scale(1.05); }
+.row img { cursor: pointer; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: flex; align-items: center; justify-content: center; z-index: 10; }
+.modal iframe { width: 80%; aspect-ratio: 16 / 9; border: none; }
